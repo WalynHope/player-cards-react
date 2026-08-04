@@ -1,0 +1,34 @@
+const players =[
+{
+    name: "Christiano Ronaldo",
+    team: "Al Nassr",
+    nationality:"Portuguese",
+    jerseyNumber: 7,
+    age: 41,
+    imageUrl:
+},
+{
+    name: "",
+    team: "Al Nassr",
+    nationality:"Portuguese",
+    jerseyNumber: 7,
+    age: 41,
+    imageUrl:
+},
+{
+    name: "Christiano Ronaldo",
+    team: "Al Nassr",
+    nationality:"Portuguese",
+    jerseyNumber: 7,
+    age: 41,
+    imageUrl:
+},
+{
+    name: "Christiano Ronaldo",
+    team: "Al Nassr",
+    nationality:"Portuguese",
+    jerseyNumber: 7,
+    age: 41,
+    imageUrl:
+},
+]

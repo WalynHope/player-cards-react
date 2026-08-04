@@ -1,0 +1,10 @@
+import React from 'react';
+import Card from 'react-bootstrap/Card';
+
+const player = ({ name, team, nationality, jerseyNumber, age, imageUrl });
+
+// Inline style for card component
+const cardStyle = {
+    width: '18rem',
+    margin: 
+}

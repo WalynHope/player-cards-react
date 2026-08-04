@@ -1,0 +1,6 @@
+const players =[
+{
+    name:
+    team:
+}
+]

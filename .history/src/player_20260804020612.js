@@ -1,0 +1,26 @@
+import React from 'react';
+import Card from 'react-bootstrap/Card';
+
+const player = ({ name, team, nationality, jerseyNumber, age, imageUrl });
+
+// Inline style for card component
+const cardStyle = {
+    width: '18rem',
+    margin: '15px',
+    boxShadow: '0 4px 8px rgba(0,0,0,0.15)'
+    borderRadius: '10px',
+    overflow: 'hidden'
+};
+
+const imgStyle = {
+    height: '220px',
+    objectFit: 'cover'
+};
+
+return (
+    <Card style={cardStyle}>
+        <Card.Img variant="top" src={imageUrl} alt={name} style={imgStyle} />
+        <Card.Body>
+            Cars
+    </Card>
+)

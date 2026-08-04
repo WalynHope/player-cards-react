@@ -1,0 +1,5 @@
+import React from 'react';
+import Card from 'react-bootstrap/Card';
+
+const player = ({ name, team, nationality, jerseyNumber, age, imageUrl });
+

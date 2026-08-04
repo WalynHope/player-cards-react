@@ -1,0 +1,18 @@
+import React from 'react';
+import Player from './Player';
+import players from './players';
+
+const PlayersList = () => {
+    const containerStyle = {
+        display: 'flex'
+        flexWrap: 'wrap',
+        justifyContent: 'center',
+        padding: '20px'
+    };
+
+    return (
+        <div style={containerStyle}>
+            {players.map((player,index) =>())}
+        </div>
+    )
+}
